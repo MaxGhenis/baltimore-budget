@@ -1,0 +1,190 @@
+.panel {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.panel-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--mdipp-dark);
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--mdipp-teal);
+}
+
+.control-group {
+  padding: 1rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.control-group:last-of-type {
+  border-bottom: none;
+}
+
+.control-group.nested {
+  padding-left: 1rem;
+  border-left: 2px solid #e8e8e8;
+  margin-left: 0.5rem;
+}
+
+.change-indicator {
+  display: flex;
+  gap: 0.5rem;
+  align-items: baseline;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.change-label {
+  color: #555;
+  font-weight: 500;
+}
+
+.change-delta {
+  font-weight: 600;
+}
+
+.panel-summary {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  background: var(--mdipp-bg);
+  border-radius: 8px;
+  border-left: 3px solid var(--mdipp-teal);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.summary-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--mdipp-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.summary-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Agency list styles */
+.agency-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.agency-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.agency-item:last-child {
+  border-bottom: none;
+}
+
+.agency-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.15rem;
+}
+
+.agency-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--mdipp-dark);
+}
+
+.agency-name.critical::after {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: #dc2626;
+  border-radius: 50%;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.agency-original {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+.agency-tooltip {
+  font-size: 0.75rem;
+  color: #888;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+/* Reforms section */
+.reforms-section {
+  margin-top: 2rem;
+}
+
+.reforms-category {
+  margin-bottom: 2rem;
+}
+
+.reforms-category-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--mdipp-dark);
+  margin: 0 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--mdipp-teal);
+}
+
+.reforms-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.reform-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.reform-cost {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--mdipp-teal);
+  margin-top: 0.5rem;
+}
+
+.reforms-total {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+  background: white;
+  border-radius: 10px;
+  border-left: 3px solid var(--mdipp-teal);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.mail-link {
+  color: var(--mdipp-teal);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.mail-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .reforms-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,143 @@
+.balance-banner {
+  background: white;
+  border-bottom: 3px solid var(--mdipp-teal);
+  padding: 1.25rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.balance-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.balance-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.balance-icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.balance-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.balance-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+  color: #666;
+}
+
+.balance-amount {
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.surplus .balance-icon,
+.surplus .balance-amount {
+  color: #16a34a;
+}
+
+.deficit .balance-icon,
+.deficit .balance-amount {
+  color: #dc2626;
+}
+
+.balanced .balance-icon,
+.balanced .balance-amount {
+  color: var(--mdipp-teal);
+}
+
+.share-section {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.share-btn {
+  padding: 0.5rem 1.25rem;
+  background: var(--mdipp-teal);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: inherit;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
+
+.share-btn:hover {
+  opacity: 0.9;
+}
+
+.share-url-row {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.share-url-input {
+  font-size: 0.75rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 220px;
+  font-family: monospace;
+  color: #444;
+}
+
+.copy-btn {
+  padding: 0.35rem 0.75rem;
+  background: var(--mdipp-dark);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-family: inherit;
+  transition: opacity 0.15s;
+}
+
+.copy-btn:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 640px) {
+  .balance-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .balance-amount {
+    font-size: 1.5rem;
+  }
+
+  .share-section {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .share-url-row {
+    width: 100%;
+  }
+
+  .share-url-input {
+    width: 100%;
+    flex: 1;
+  }
+}

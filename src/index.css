@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600;700&display=swap');
+
+:root {
+  --mdipp-teal: #226E93;
+  --mdipp-teal-light: #49AAD4;
+  --mdipp-dark: #212121;
+  --mdipp-bg: #f5f6f8;
+  --mdipp-card: #ffffff;
+
+  font-family: 'Lato', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--mdipp-dark);
+  background-color: var(--mdipp-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
