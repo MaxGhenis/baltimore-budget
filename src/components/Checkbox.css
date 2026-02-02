@@ -32,8 +32,8 @@
 }
 
 .checkbox-input:checked + .checkbox-custom {
-  background: var(--mdipp-teal);
-  border-color: var(--mdipp-teal);
+  background: var(--mdipp-maroon);
+  border-color: var(--mdipp-maroon);
 }
 
 .checkbox-input:checked + .checkbox-custom::after {

@@ -19,7 +19,7 @@
   background: white;
   border-radius: 8px;
   padding: 1.25rem;
-  border-left: 3px solid var(--mdipp-teal);
+  border-left: 3px solid var(--mdipp-maroon);
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
@@ -41,7 +41,7 @@
 .overview-value {
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--mdipp-teal);
+  color: var(--mdipp-maroon);
   font-variant-numeric: tabular-nums;
 }
 

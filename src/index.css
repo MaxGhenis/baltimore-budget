@@ -1,13 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600;700&display=swap');
-
 :root {
-  --mdipp-teal: #226E93;
-  --mdipp-teal-light: #49AAD4;
-  --mdipp-dark: #212121;
-  --mdipp-bg: #f5f6f8;
+  --mdipp-maroon: #9D2235;
+  --mdipp-orange: #E8743B;
+  --mdipp-dark: #333333;
+  --mdipp-bg: #F5F5F5;
   --mdipp-card: #ffffff;
+  --mdipp-warm-bg: #FFF9F0;
 
-  font-family: 'Lato', system-ui, sans-serif;
+  font-family: Georgia, 'Times New Roman', serif;
   line-height: 1.5;
   font-weight: 400;
   color: var(--mdipp-dark);

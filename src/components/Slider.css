@@ -18,7 +18,7 @@
 .slider-value {
   font-weight: 700;
   font-size: 0.9rem;
-  color: var(--mdipp-teal);
+  color: var(--mdipp-maroon);
   font-variant-numeric: tabular-nums;
 }
 
@@ -37,8 +37,8 @@
   border-radius: 3px;
   background: linear-gradient(
     to right,
-    var(--mdipp-teal) 0%,
-    var(--mdipp-teal) var(--fill-percent),
+    var(--mdipp-maroon) 0%,
+    var(--mdipp-maroon) var(--fill-percent),
     #e0e0e0 var(--fill-percent),
     #e0e0e0 100%
   );
@@ -52,7 +52,7 @@
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: var(--mdipp-teal);
+  background: var(--mdipp-maroon);
   border: 3px solid white;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
   cursor: pointer;
@@ -67,7 +67,7 @@
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: var(--mdipp-teal);
+  background: var(--mdipp-maroon);
   border: 3px solid white;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
   cursor: pointer;
